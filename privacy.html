@@ -1,18 +1,22 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>사과 키보드 개인정보 처리방침</title><style>body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;max-width:680px;margin:0 auto;padding:40px 22px 80px;line-height:1.7;color:#1c1c1e;background:#fff}h1{font-size:28px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 8px}p,li{font-size:16px}.sub{color:#6e6e73;margin:0 0 28px}a{color:#5c57f7}nav{margin-bottom:34px;font-size:15px}nav a{margin-right:16px}footer{margin-top:48px;color:#8e8e93;font-size:13px}@media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}.sub{color:#98989f}}</style></head><body>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>사과 키보드 개인정보 처리방침</title><style>body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;max-width:680px;margin:0 auto;padding:40px 22px 80px;line-height:1.7;color:#1c1c1e;background:#fff}h1{font-size:28px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 8px}p,li{font-size:16px}.sub{color:#6e6e73;margin:0 0 28px}body{overflow-wrap:anywhere}a{color:#155f58}nav{margin-bottom:34px;font-size:15px}nav a{margin-right:16px}footer{margin-top:48px;color:#8e8e93;font-size:13px}@media(prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}.sub{color:#98989f}a{color:#bced91}}</style></head><body>
 <nav><a href="./">지원</a><a href="privacy.html">개인정보 처리방침</a></nav>
-<h1>개인정보 처리방침</h1><p class="sub">시행일: 2026년 12월 8일</p>
-<p>사과 키보드(이하 "앱")는 사용자의 개인정보를 수집하지 않습니다.</p>
-<h2>수집하는 정보</h2>
-<p>없습니다. 앱과 키보드는 입력한 내용, 배운 단어, 설정을 개발자나 제3자의 서버로 보내지 않습니다. 앱에는 광고, 분석 도구, 추적 기능이 없습니다.</p>
+<h1>개인정보 처리방침</h1><p class="sub">시행일 2026년 12월 14일</p>
+<p>사과 키보드는 단어 학습, 추천, 교정을 기기에서 처리합니다. 입력 내용과 음성을 개발자 서버로 보내지 않습니다. 광고나 다른 앱에서의 활동을 추적하는 기능은 없습니다.</p>
+<h2>선택 진단 공유</h2>
+<p><strong>진단 공유는 기본으로 꺼져 있습니다.</strong> 전체 접근을 허용하거나 앱을 업데이트해도 자동으로 동의하지 않습니다. 1.1 빌드 48부터 지원하는 이 기능은 앱의 설정 → 진단 정보에서 ‘키보드 진단 정보 자동 공유’를 직접 켜고 키보드의 전체 접근을 허용하면 반응 속도와 교정 기능 개선을 위해 다음 여섯 가지 횟수를 집계합니다.</p>
+<ul><li>키 입력 처리 횟수와 그중 16ms 이상 걸린 횟수</li><li>추천 계산 횟수와 그중 16ms 이상 걸린 횟수</li><li>자동 교정 횟수와 원문으로 복원한 횟수</li></ul>
+<p>앱을 열어 둔 동안 하루 최대 한 번, 앱의 ‘전송 정보’에 표시된 개발자 수신 주소(sagwa-keyboard-diagnostics.sagwa-keyboard.workers.dev)로 전송합니다. 보고서 형식의 버전, 키보드 빌드 번호와 재시도 중 중복을 막기 위한 보고서별 임의 번호를 함께 보냅니다. 입력한 글, 추천 단어, 음성, 클립보드 내용과 기기 식별자는 보고서에 포함되지 않습니다.</p>
+<p>수신과 저장에 Cloudflare Workers와 D1을 사용합니다. 인터넷 요청을 전달할 때 Cloudflare가 IP 주소 등 연결 정보를 처리할 수 있습니다. 개발자의 진단 데이터베이스에는 날짜와 빌드별 합계, 접수 건수 및 중복 확인값을 최대 31일 보관합니다. 삭제 후 복구용 사본이 최대 7일 더 남을 수 있습니다.</p>
+<p>공유를 끄면 집계와 전송을 중단하고 이 기기의 미전송 기록을 지웁니다. 이미 전송된 합계는 위 보관 기간에 따라 삭제됩니다. Apple의 충돌 보고는 별도로 관리됩니다. 참여하지 않아도 키보드의 모든 기능을 이용할 수 있습니다.</p>
+<h2>받아쓰기</h2>
+<p>지원 기기에서 마이크와 음성 인식 권한을 허용하면 기기 내에서 한국어를 글자로 바꿉니다. 처음에는 음성 모델을 내려받을 수 있습니다.</p>
 <h2>기기 안에 저장되는 정보</h2>
 <ul><li>자주 쓰는 단어와 이어 쓰는 말, 고친 오타 기록(추천과 교정에 사용)</li><li>자주 쓰는 문구, 클립보드 기록, 최근 쓴 이모지</li><li>키보드 설정</li></ul>
-<p>이 정보는 사용자의 기기 안에만 저장되며, 앱을 지우면 함께 지워집니다. 사용자가 앱에서 직접 파일로 내보내지 않는 한 기기 밖으로 나가지 않습니다.</p>
+<p>앱은 이 정보를 기기 안에 보관합니다. 직접 내보낸 학습 사전 백업은 사용자가 선택한 위치에 별도로 남습니다.</p>
 <h2>전체 접근 허용</h2>
-<p>키보드의 "전체 접근 허용"은 키 진동과 소리, 그리고 앱과 키보드가 설정과 배운 단어를 주고받는 데 쓰입니다. 전체 접근을 켜도 입력 내용을 네트워크로 보내지 않습니다.</p>
+<p>키보드의 "전체 접근 허용"은 키 진동과 소리, 그리고 앱과 키보드가 설정과 배운 단어를 주고받는 데 쓰입니다. 키보드에서 받아쓰기와 단축어를 사용하거나 동의한 진단 통계를 집계할 때에도 필요합니다. 전체 접근을 켜도 입력 내용을 네트워크로 보내지 않습니다.</p>
 <h2>연락처 이름</h2>
-<p>아이폰은 키보드에 연락처의 이름을 알려 주는 기능을 제공합니다. 앱은 이 이름을 추천에만 쓰고, 저장하거나 기기 밖으로 보내지 않습니다.</p>
-<h2>어린이</h2>
-<p>앱은 누구에게서도 개인정보를 수집하지 않습니다.</p>
+<p>아이폰은 키보드에 연락처의 이름을 알려 주는 기능을 제공합니다. 키보드는 이 목록을 기기 안에서 추천하고 잘못된 교정을 막는 데 사용합니다. 연락처 목록은 진단 보고서에 포함되지 않습니다.</p>
 <h2>방침의 변경</h2>
 <p>이 방침이 바뀌면 이 페이지에 게시합니다.</p>
 <h2>문의</h2>
